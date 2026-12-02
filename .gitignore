@@ -1,0 +1,6 @@
+settings.json
+app_backup.py
+app_final.py
+__pycache__/
+*.zip
+.env
